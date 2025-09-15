@@ -17,23 +17,22 @@ document.getElementById("login").addEventListener("click",
         }   
 })
 
-
-document.getElementById("sjekk").addEventListener("click", function(){
-    const n1 = Number(document.getElementById("nummer1").value);
-    const n2 = Number(document.getElementById("nummer2").value);
-    const n3 = Number(document.getElementById("nummer3").value);
+document.getElementById("btnTall0").addEventListener("click", function() {
+    const n1 = Number(document.getElementById("tall1").value);
+    const n2 = Number(document.getElementById("tall2").value);
+    const n3 = Number(document.getElementById("tall3").value);
         
-    const res = (n1 + n2 + n3) / 3
+    const res = (n1 + n2 + n3)
 
     alert(res)
-}) 
+})
 
 // Oppgave 2
 document.getElementById("btnTall").addEventListener("click",
     function () {
-        const tall1 = Number(document.getElementById("tall1").value);
-        const tall2 = Number(document.getElementById("tall2").value);
-        const tall3 = Number(document.getElementById("tall3").value);
+        const tall1 = Number(document.getElementById("tall4").value);
+        const tall2 = Number(document.getElementById("tall5").value);
+        const tall3 = Number(document.getElementById("tall6").value);
  
         const gjennomsnitt = (tall1 + tall2 + tall3) / 3;
  
@@ -95,7 +94,7 @@ document.getElementById("btnLoop").addEventListener("click",
  
 document.getElementById("btnKarakter").addEventListener("click", 
     function () {
-        const inputKarakter = Number(document.getElementById("inputKarakter").value);
+        let inputKarakter = document.getElementById("inputKarakter").value;
  
         if (inputKarakter < 0) {
             alert("STRYK");
